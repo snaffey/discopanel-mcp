@@ -1,0 +1,46 @@
+{
+  "name": "discopanel-mcp",
+  "version": "1.0.0",
+  "description": "MCP server to manage DiscoPanel (Minecraft servers) from Claude and other MCP clients: servers, console, files, mods, modules, tasks, backups and the full API",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "discopanel-mcp": "server.js"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20.12"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "yaml": "^2.8.0",
+    "zod": "^4.6.7"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "discopanel",
+    "minecraft",
+    "self-hosted",
+    "claude"
+  ],
+  "license": "MIT",
+  "author": "snaffey",
+  "files": [
+    "server.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/snaffey/discopanel-mcp.git"
+  },
+  "homepage": "https://github.com/snaffey/discopanel-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/snaffey/discopanel-mcp/issues"
+  }
+}
